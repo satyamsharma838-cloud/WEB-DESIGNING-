@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1 align="center">Student Registration Form</h1>
+    <hr>
+
+    <form action="submit.html" method="post">
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter valid email address" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="bba">BBA</option>
+            <option value="mca">MCA</option>
+        </select>
+        <br><br>
+
+        <label>Contact No:</label>
+        <input type="tel" name="contact" placeholder="Enter phone number" required>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30" placeholder="Enter your address" required></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <hr>
+    <p align="center">&copy; 2025 Student Registration Portal</p>
+<hr>
+<footer>Name:Satyam Sharma <br>
+Section:AIML-5<br>
+Adm no:2026B15310329 <footer>
+</body>
+</html>
